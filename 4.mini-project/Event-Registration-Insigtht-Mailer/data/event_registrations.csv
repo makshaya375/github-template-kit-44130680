@@ -1,0 +1,151 @@
+reg_id,event_name,department,year_of_study,registered_on,attended,feedback_score
+REG001,Web Development Workshop,ECE,1,2026-12-09,Yes,2.0
+REG002,Web Development Workshop,ECE,1,2026-12-19,Yes,1.0
+REG003,AI Workshop,CSE,2,2026-12-17,Yes,5.0
+REG004,AI Workshop,MECH,4,2026-12-08,Yes,3.0
+REG005,AI Workshop,CSE,4,2026-12-11,Yes,2.0
+REG006,Python Workshop,ECE,1,2026-12-13,Yes,3.0
+REG007,Web Development Workshop,IT,1,2026-12-15,Yes,4.0
+REG008,AI Workshop,MECH,3,2026-12-21,Yes,3.0
+REG009,Web Development Workshop,CSE,1,2026-12-02,Yes,3.0
+REG010,AI Workshop,CSE,1,2026-12-13,Yes,3.0
+REG011,AI Workshop,IT,3,2026-12-07,Yes,1.0
+REG012,Web Development Workshop,CSE,2,2026-12-06,Yes,3.0
+REG013,Web Development Workshop,MECH,2,2026-12-11,No,
+REG014,AI Workshop,CSE,1,2026-12-11,Yes,1.0
+REG015,AI Workshop,MECH,3,2026-12-07,Yes,4.0
+REG016,Web Development Workshop,EEE,2,2026-12-09,Yes,5.0
+REG017,Web Development Workshop,IT,4,2026-12-19,Yes,2.0
+REG018,AI Workshop,MECH,4,2026-12-03,No,
+REG019,AI Workshop,CSE,2,2026-12-14,Yes,4.0
+REG020,Python Workshop,MECH,4,2026-12-17,Yes,5.0
+REG021,AI Workshop,ECE,3,2026-12-21,Yes,3.0
+REG022,Python Workshop,CSE,4,2026-12-01,No,
+REG023,Web Development Workshop,IT,2,2026-12-17,No,
+REG024,Web Development Workshop,IT,2,2026-12-05,Yes,2.0
+REG025,Web Development Workshop,MECH,1,2026-12-20,Yes,1.0
+REG026,AI Workshop,IT,3,2026-12-08,Yes,5.0
+REG027,AI Workshop,ECE,4,2026-12-03,No,
+REG028,Web Development Workshop,CSE,2,2026-12-16,No,
+REG029,AI Workshop,IT,4,2026-12-07,No,
+REG030,Web Development Workshop,CSE,3,2026-12-13,No,
+REG031,Web Development Workshop,IT,4,2026-12-17,Yes,2.0
+REG032,AI Workshop,ECE,3,2026-12-01,Yes,2.0
+REG033,Web Development Workshop,CSE,1,2026-12-03,Yes,1.0
+REG034,AI Workshop,ECE,1,2026-12-11,Yes,2.0
+REG035,Python Workshop,EEE,2,2026-12-18,Yes,5.0
+REG036,Web Development Workshop,EEE,2,2026-12-16,No,
+REG037,AI Workshop,ECE,1,2026-12-14,Yes,4.0
+REG038,Python Workshop,ECE,1,2026-12-02,Yes,3.0
+REG039,AI Workshop,CSE,2,2026-12-07,Yes,2.0
+REG040,Python Workshop,CSE,3,2026-12-15,Yes,1.0
+REG041,Python Workshop,MECH,1,2026-12-02,Yes,5.0
+REG042,AI Workshop,ECE,2,2026-12-06,Yes,4.0
+REG043,AI Workshop,EEE,1,2026-12-06,Yes,4.0
+REG044,Python Workshop,EEE,3,2026-12-14,Yes,5.0
+REG045,Web Development Workshop,EEE,2,2026-12-07,Yes,1.0
+REG046,Web Development Workshop,MECH,1,2026-12-11,Yes,5.0
+REG047,Python Workshop,MECH,2,2026-12-02,No,
+REG048,AI Workshop,CSE,1,2026-12-20,Yes,2.0
+REG049,Python Workshop,ECE,2,2026-12-19,Yes,5.0
+REG050,AI Workshop,EEE,3,2026-12-09,Yes,3.0
+REG051,AI Workshop,IT,4,2026-12-05,Yes,3.0
+REG052,Python Workshop,IT,1,2026-12-01,Yes,5.0
+REG053,AI Workshop,ECE,2,2026-12-17,Yes,3.0
+REG054,AI Workshop,CSE,3,2026-12-10,Yes,5.0
+REG055,Web Development Workshop,IT,1,2026-12-18,Yes,1.0
+REG056,AI Workshop,IT,1,2026-12-04,Yes,2.0
+REG057,Python Workshop,IT,2,2026-12-11,Yes,3.0
+REG058,Web Development Workshop,EEE,3,2026-12-02,Yes,4.0
+REG059,Python Workshop,ECE,1,2026-12-11,No,
+REG060,Web Development Workshop,IT,2,2026-12-15,Yes,4.0
+REG061,Web Development Workshop,ECE,1,2026-12-03,No,
+REG062,Web Development Workshop,CSE,1,2026-12-12,Yes,2.0
+REG063,Python Workshop,CSE,1,2026-12-10,Yes,1.0
+REG064,Python Workshop,CSE,2,2026-12-04,Yes,5.0
+REG065,Python Workshop,MECH,2,2026-12-08,No,
+REG066,AI Workshop,EEE,1,2026-12-06,Yes,3.0
+REG067,Python Workshop,CSE,3,2026-12-06,No,
+REG068,AI Workshop,EEE,1,2026-12-16,Yes,4.0
+REG069,Python Workshop,IT,2,2026-12-08,Yes,2.0
+REG070,Python Workshop,IT,3,2026-12-03,No,
+REG071,Python Workshop,IT,4,2026-12-18,Yes,1.0
+REG072,AI Workshop,IT,2,2026-12-19,No,
+REG073,Python Workshop,ECE,1,2026-12-20,Yes,3.0
+REG074,Python Workshop,MECH,1,2026-12-13,No,
+REG075,AI Workshop,IT,1,2026-12-14,Yes,5.0
+REG076,Web Development Workshop,CSE,3,2026-12-14,Yes,3.0
+REG077,Web Development Workshop,IT,1,2026-12-10,Yes,4.0
+REG078,Python Workshop,EEE,3,2026-12-18,Yes,4.0
+REG079,Web Development Workshop,EEE,2,2026-12-20,Yes,4.0
+REG080,Web Development Workshop,ECE,3,2026-12-10,Yes,5.0
+REG081,Web Development Workshop,IT,4,2026-12-15,Yes,2.0
+REG082,Web Development Workshop,EEE,2,2026-12-03,Yes,5.0
+REG083,Python Workshop,ECE,2,2026-12-10,Yes,2.0
+REG084,AI Workshop,ECE,1,2026-12-08,No,
+REG085,Web Development Workshop,ECE,4,2026-12-14,No,
+REG086,Web Development Workshop,CSE,4,2026-12-16,Yes,2.0
+REG087,Web Development Workshop,ECE,1,2026-12-14,Yes,5.0
+REG088,Python Workshop,ECE,2,2026-12-04,Yes,4.0
+REG089,Web Development Workshop,MECH,3,2026-12-15,Yes,5.0
+REG090,Python Workshop,MECH,4,2026-12-06,Yes,4.0
+REG091,Python Workshop,IT,2,2026-12-21,Yes,5.0
+REG092,Python Workshop,CSE,3,2026-12-15,Yes,3.0
+REG093,AI Workshop,IT,3,2026-12-11,No,
+REG094,AI Workshop,CSE,2,2026-12-08,Yes,2.0
+REG095,Web Development Workshop,CSE,1,2026-12-14,Yes,5.0
+REG096,Python Workshop,EEE,1,2026-12-07,No,
+REG097,Python Workshop,MECH,1,2026-12-19,Yes,1.0
+REG098,Python Workshop,IT,4,2026-12-14,Yes,5.0
+REG099,Web Development Workshop,CSE,4,2026-12-08,Yes,4.0
+REG100,AI Workshop,EEE,3,2026-12-13,Yes,4.0
+REG101,AI Workshop,MECH,1,2026-12-13,Yes,1.0
+REG102,AI Workshop,EEE,2,2026-12-15,Yes,3.0
+REG103,Python Workshop,IT,2,2026-12-15,Yes,4.0
+REG104,Python Workshop,EEE,3,2026-12-03,Yes,5.0
+REG105,AI Workshop,IT,2,2026-12-21,Yes,1.0
+REG106,AI Workshop,CSE,2,2026-12-01,Yes,2.0
+REG107,AI Workshop,EEE,1,2026-12-19,No,
+REG108,Python Workshop,IT,3,2026-12-06,Yes,1.0
+REG109,AI Workshop,IT,1,2026-12-19,Yes,3.0
+REG110,Web Development Workshop,EEE,4,2026-12-07,Yes,2.0
+REG111,AI Workshop,IT,1,2026-12-19,No,
+REG112,Python Workshop,MECH,4,2026-12-12,Yes,3.0
+REG113,AI Workshop,EEE,4,2026-12-04,Yes,3.0
+REG114,Web Development Workshop,EEE,2,2026-12-14,Yes,5.0
+REG115,Web Development Workshop,IT,4,2026-12-15,Yes,5.0
+REG116,Python Workshop,IT,2,2026-12-03,Yes,4.0
+REG117,AI Workshop,EEE,4,2026-12-11,Yes,3.0
+REG118,AI Workshop,EEE,2,2026-12-12,No,
+REG119,Python Workshop,IT,3,2026-12-18,Yes,2.0
+REG120,AI Workshop,CSE,4,2026-12-16,Yes,2.0
+REG121,Web Development Workshop,EEE,4,2026-12-15,No,
+REG122,AI Workshop,IT,2,2026-12-13,Yes,3.0
+REG123,Web Development Workshop,MECH,3,2026-12-16,Yes,3.0
+REG124,Python Workshop,MECH,3,2026-12-12,Yes,3.0
+REG125,Python Workshop,IT,2,2026-12-04,Yes,3.0
+REG126,AI Workshop,MECH,2,2026-12-07,Yes,4.0
+REG127,Python Workshop,MECH,3,2026-12-04,No,
+REG128,Python Workshop,CSE,3,2026-12-06,Yes,5.0
+REG129,AI Workshop,IT,1,2026-12-02,Yes,2.0
+REG130,Web Development Workshop,EEE,1,2026-12-01,Yes,4.0
+REG131,Python Workshop,EEE,3,2026-12-06,No,
+REG132,Python Workshop,EEE,1,2026-12-03,Yes,1.0
+REG133,Web Development Workshop,ECE,2,2026-12-05,No,
+REG134,Python Workshop,ECE,2,2026-12-04,Yes,4.0
+REG135,Web Development Workshop,MECH,2,2026-12-17,Yes,4.0
+REG136,Python Workshop,MECH,4,2026-12-10,Yes,1.0
+REG137,Web Development Workshop,ECE,2,2026-12-21,Yes,1.0
+REG138,AI Workshop,CSE,2,2026-12-18,Yes,1.0
+REG139,Python Workshop,EEE,4,2026-12-10,Yes,3.0
+REG140,Web Development Workshop,IT,4,2026-12-03,Yes,3.0
+REG141,Web Development Workshop,MECH,2,2026-12-14,Yes,2.0
+REG142,Web Development Workshop,CSE,3,2026-12-05,Yes,2.0
+REG143,Python Workshop,MECH,3,2026-12-15,Yes,3.0
+REG144,Web Development Workshop,EEE,3,2026-12-17,Yes,4.0
+REG145,AI Workshop,MECH,1,2026-12-14,Yes,5.0
+REG146,Python Workshop,ECE,1,2026-12-08,No,
+REG147,Web Development Workshop,MECH,1,2026-12-09,Yes,2.0
+REG148,Python Workshop,MECH,4,2026-12-09,Yes,5.0
+REG149,Python Workshop,EEE,1,2026-12-16,Yes,3.0
+REG150,Python Workshop,ECE,2,2026-12-11,Yes,4.0

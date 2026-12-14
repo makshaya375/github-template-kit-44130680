@@ -1,0 +1,19 @@
+
+Generate a professional and friendly thank-you email
+for a student who attended an event.
+
+Use these exact placeholders:
+{name}
+{event}
+{department}
+
+Requirements:
+1. Start with Dear {name}.
+2. Thank the student for attending {event}.
+3. Mention their {department} department naturally.
+4. Use a polite and professional tone.
+5. Include a suitable email subject.
+6. End with Event Coordination Team.
+7. Preserve all placeholders exactly as written.
+8. Do not generate any real email address.
+9. Return only the email draft.

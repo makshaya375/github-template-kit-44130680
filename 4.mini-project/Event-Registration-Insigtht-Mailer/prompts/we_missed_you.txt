@@ -1,0 +1,21 @@
+
+Generate a polite and friendly follow-up email
+for a student who registered but did not attend an event.
+
+Use these exact placeholders:
+{name}
+{event}
+{department}
+
+Requirements:
+1. Start with Dear {name}.
+2. Mention {event}.
+3. Politely communicate that the student was missed.
+4. Encourage participation in future events.
+5. Mention {department} naturally.
+6. Do not blame or criticise the student.
+7. Include a suitable email subject.
+8. End with Event Coordination Team.
+9. Preserve all placeholders exactly.
+10. Do not generate real email addresses.
+11. Return only the email draft.
