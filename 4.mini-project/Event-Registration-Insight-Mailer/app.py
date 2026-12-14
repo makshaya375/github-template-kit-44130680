@@ -7,6 +7,23 @@ import streamlit as st
 from groq import Groq
 from dotenv import load_dotenv
 
+# Get the folder where app.py is located
+BASE_DIR = Path(__file__).resolve().parent
+
+# Get the prompts folder
+PROMPTS_DIR = BASE_DIR / "prompts"
+
+# Function to load prompt files
+def load_prompt(filename):
+    prompt_path = PROMPTS_DIR / filename
+
+    if not prompt_path.is_file():
+        raise FileNotFoundError(
+            f"Prompt file not found: {prompt_path}"
+        )
+
+    return prompt_path.read_text(encoding="utf-8")
+
 
 # --------------------------------------------------
 # 1. APPLICATION CONFIGURATION
@@ -30,7 +47,7 @@ REQUIRED_COLUMNS = [
     "feedback_score"
 ]
 
-PROMPT_DIR = Path("prompts")
+PROMPT_DIR = Path(__file__).resolve().parent / "prompts"
 
 
 # --------------------------------------------------
